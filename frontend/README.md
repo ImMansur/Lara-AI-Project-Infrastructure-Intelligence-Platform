@@ -27,17 +27,8 @@ Lara supports governance of AI nodes, deployments, and pipelines across a unifie
 
 ## 🔌 Platform Integrations
 
-Lara connects with your existing enterprise systems to build a centralized knowledge graph.
-
-### Core Active Connections:
-- **Collaboration & Docs:** Microsoft Teams (Microsoft Graph transcript extraction), Outlook emails, SharePoint, Confluence, OneDrive.
-- **Task & Source Control:** Jira tickets, GitHub repositories, Azure DevOps pipelines.
-- **Monitoring & Security:** Azure Monitor, AWS CloudWatch, Google Cloud Logs, Azure Key Vault.
-
-### Roadmap Integrations (Under Development):
-- **Microsoft Copilot:** Conversational agent integration.
-- **ServiceNow:** Ticket automation for delivery risks.
-- **Multi-channel Slack & Teams Notification Routing:** Push Daily Stand-Ups, Spend Alerts, and Risk Warnings to active channels.
+- **Active Connections:** Microsoft Teams (Graph transcript sync), Outlook emails, SharePoint, Confluence, OneDrive, Jira, GitHub, and Azure DevOps.
+- **Upcoming Roadmap Integrations:** Microsoft Copilot (direct conversational integration), ServiceNow (risk ticketing automation), and multi-channel notification routing to Slack/Teams channels.
 
 ---
 

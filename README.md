@@ -44,18 +44,24 @@ Lara is designed for a fully **multi-cloud** ecosystem. By referencing infrastru
 
 ---
 
-## 🔌 Planned & Existing Integrations
-Lara acts as a centralized brain by connecting with key enterprise systems.
+## 🔌 Platform Integrations
 
-### Core Active Connections:
-- **Collaboration & Docs:** Microsoft Teams (Microsoft Graph transcripts), Outlook, SharePoint, OneDrive, Confluence.
-- **Task & Git Ops:** Jira, GitHub, Azure DevOps.
-- **Monitoring & Security:** Azure Monitor, AWS CloudWatch, Google Cloud Logs, Azure Key Vault.
+- **Active Connections:** Microsoft Teams (Graph transcript sync), Outlook emails, SharePoint, Confluence, OneDrive, Jira, GitHub, and Azure DevOps.
+- **Upcoming Roadmap Integrations:** Microsoft Copilot (direct conversational integration), ServiceNow (risk ticketing automation), and multi-channel notification routing to Slack/Teams channels.
 
-### Upcoming Roadmap Integrations:
-- **Microsoft Copilot:** Direct conversational integration.
-- **ServiceNow:** Auto-escalation of risks and compliance tickets.
-- **Multi-channel Slack & Teams Notification Routing:** Push daily stand-up summaries and operational spend alerts directly to channels.
+---
+
+## 📋 The Seven Core Capabilities (From Design Architecture)
+
+Lara bridges enterprise collaboration systems, project management tools, and cloud AI services through seven core capabilities:
+
+1. **Intelligent Knowledge Graph:** Integrates and maps relationships between projects, sprints, tasks, people, meetings, decisions, and model deployments.
+2. **AI Project Assistant:** A conversational assistant that understands the organization's project context to answer grounded queries (e.g., *"What decisions were made during Sprint 8?"*).
+3. **Meeting Intelligence:** Automatically processes meeting transcripts to extract action items, contextual decisions, and key summaries.
+4. **Smart Task Intelligence:** Predicts delays, detects duplicate tickets across Jira/Azure DevOps, and maps blocker dependencies.
+5. **AI Report Generation:** Automatically generates daily stand-ups, risk registers, and steering committee decks.
+6. **Project Intelligence Dashboard:** Role-specific dashboards presenting metrics for C-suite executive, PM, developer, and IT operations teams.
+7. **AI Infrastructure & Resource Management:** Single pane of glass managing Azure OpenAI resource topologies, model deployments, API key rotation, and token costs.
 
 ---
 
