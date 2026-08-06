@@ -19,9 +19,9 @@ Lara acts as the enterprise intelligence layer—or the Digital Project Brain—
 ## ☁️ Multi-Cloud AI Infrastructure Governance
 
 Lara supports governance of AI nodes, deployments, and pipelines across a unified **multi-cloud** topology. By referencing state files and infrastructure automation configurations managed by **TerraDeploy**, Lara provides monitoring and cost tracking across:
-- **Microsoft Azure:** Centralized Azure OpenAI resource deployments, Azure Key Vault credential management, AKS, and Log Analytics.
-- **Amazon Web Services (AWS):** EC2/GPU clusters, EKS deployments, S3 buckets, and CloudWatch log groups.
-- **Google Cloud Platform (GCP):** Cloud SQL, GKE nodes, Google Cloud Storage buckets, and project-level logging sinks.
+- **Microsoft Azure:** Centralized Azure OpenAI resource deployments, Azure AI Foundry, Azure Key Vault credential management, AKS, and Log Analytics.
+- **Amazon Web Services (AWS):** AWS Bedrock endpoints, EC2/GPU clusters, EKS deployments, S3 buckets, and CloudWatch log groups.
+- **Google Cloud Platform (GCP):** Google Vertex AI models, Cloud SQL, GKE nodes, Google Cloud Storage buckets, and project-level logging sinks.
 
 ---
 
@@ -34,7 +34,7 @@ Lara supports governance of AI nodes, deployments, and pipelines across a unifie
 
 ## 📋 The Seven Core Capabilities (From Design Architecture)
 
-Lara bridges enterprise collaboration systems, project management tools, and Azure AI services through seven core capabilities:
+Lara bridges enterprise collaboration systems, project management tools, and cloud AI services through seven core capabilities:
 
 ### 1. 🕸️ Intelligent Knowledge Graph
 - Creates a centralized semantic representation of enterprise knowledge by continuously discovering entities and their relationships from connected systems.
@@ -64,8 +64,9 @@ Lara bridges enterprise collaboration systems, project management tools, and Azu
   - **AI Dashboard:** Token usage, model performance, and cost analytics.
 
 ### 7. ☁️ AI Infrastructure & Resource Management
-- Centralizes governance and operational monitoring of enterprise AI infrastructure, providing a single pane of glass for Azure AI resources.
-- Manages Azure OpenAI resource topologies, model deployments, API key rotation policies, quota limits, and token usage costs.
+- Centralizes governance and operational monitoring of enterprise AI infrastructure, providing a single pane of glass across **Microsoft Azure**, **Amazon Web Services (AWS)**, and **Google Cloud Platform (GCP)**.
+- Manages Azure OpenAI, AWS Bedrock, and Google Vertex AI resource topologies, model deployments, API key rotation policies, quota limits, and token usage costs.
+- **Planned AI Infrastructure Integrations:** Anthropic Claude API monitoring, Databricks Unity Catalog, Snowflake Cortex AI, OpenAI Platform telemetry, and automated multi-cloud cost guardrails.
 
 ---
 

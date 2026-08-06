@@ -38,9 +38,9 @@ The application will start at: **http://localhost:3000**
 
 ## ☁️ Multi-Cloud AI Infrastructure Governance
 Lara is designed for a fully **multi-cloud** ecosystem. By referencing infrastructure blueprints and state configurations managed by **TerraDeploy**, Lara tracks and governs AI deployments, model instances, and operational costs across three primary cloud providers:
-- **Microsoft Azure:** Azure OpenAI model deployments, Azure Key Vault secrets, Log Analytics workspaces, and App Services.
-- **Amazon Web Services (AWS):** GPU node clusters, EKS orchestration, CloudWatch logs, and S3 datasets.
-- **Google Cloud Platform (GCP):** Cloud SQL storage, Cloud Run deployments, GKE instances, and BigQuery analytics pipelines.
+- **Microsoft Azure:** Azure OpenAI model deployments, Azure AI Foundry, Azure Key Vault secrets, Log Analytics workspaces, and App Services.
+- **Amazon Web Services (AWS):** AWS Bedrock endpoints, GPU node clusters, EKS orchestration, CloudWatch logs, and S3 datasets.
+- **Google Cloud Platform (GCP):** Google Vertex AI models, Cloud SQL storage, Cloud Run deployments, GKE instances, and BigQuery analytics pipelines.
 
 ---
 
@@ -61,7 +61,8 @@ Lara bridges enterprise collaboration systems, project management tools, and clo
 4. **Smart Task Intelligence:** Predicts delays, detects duplicate tickets across Jira/Azure DevOps, and maps blocker dependencies.
 5. **AI Report Generation:** Automatically generates daily stand-ups, risk registers, and steering committee decks.
 6. **Project Intelligence Dashboard:** Role-specific dashboards presenting metrics for C-suite executive, PM, developer, and IT operations teams.
-7. **AI Infrastructure & Resource Management:** Single pane of glass managing Azure OpenAI resource topologies, model deployments, API key rotation, and token costs.
+7. **AI Infrastructure & Resource Management:** Single pane of glass managing multi-cloud AI infrastructure across **Microsoft Azure**, **AWS**, and **GCP**. Provides unified governance for Azure OpenAI, AWS Bedrock, and Google Vertex AI, tracking model deployment topologies, token costs, quota utilization, and automated API key lifecycle rotation.
+   - *Planned AI Infrastructure Integrations:* Anthropic Claude API monitoring, Databricks Unity Catalog, Snowflake Cortex AI, OpenAI Platform telemetry, and automated multi-cloud cost guardrails.
 
 ---
 
