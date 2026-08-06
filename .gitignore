@@ -1,0 +1,53 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build and production outputs
+dist/
+build/
+.output/
+.wrangler/
+.next/
+out/
+.docusaurus/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment and secrets files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env.json
+
+# IDE / Editor configurations
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Temporary scratch and backup files
+*_step_*.tsx
+extracted_*.tsx
+original_*.tsx
+recent_*.tsx
+user_*.tsx
+
+# Remote state cache
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Exclude these platform documents and folders from being pushed to Git
+Buildr-AI-Platform-Architecture-v1.0.pdf
+TerraDeploy/
