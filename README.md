@@ -1,6 +1,6 @@
 # Lara — AI Project & Infrastructure Intelligence Platform
 
-Welcome to the Lara workspace (formerly Buildr). 
+Welcome to the Lara workspace. 
 
 Lara is an enterprise-grade solution designed to unify project management intelligence and AI infrastructure governance into a single integrated platform. Rather than functioning as a passive project tracker, Lara acts as the enterprise intelligence layer—or the Digital Project Brain—continuously capturing, connecting, and enriching information generated throughout the project delivery lifecycle.
 
